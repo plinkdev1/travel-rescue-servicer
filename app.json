@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Travel Rescue Servicer",
+    "slug": "rebound-servicer",
+    "scheme": "reboundservicer",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFFFF",
+    "web": { "bundler": "metro", "output": "single" },
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true }
+  }
+}
