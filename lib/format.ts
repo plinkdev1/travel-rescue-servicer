@@ -21,6 +21,13 @@ export const OUTCOME_HINT: Record<Outcome, string> = {
   returned_to_brand: "Consignment item — send back to the brand.",
 };
 
+export const JOB_TYPE_LABEL: Record<string, string> = {
+  laundry: "Laundry",
+  repair: "Repair",
+  replace: "Replacement",
+  recycle: "Recycling",
+};
+
 export const STATUS_LABEL: Record<string, string> = {
   requested: "Awaiting service",
   in_progress: "In progress",
