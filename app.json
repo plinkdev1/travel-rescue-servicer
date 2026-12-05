@@ -1,14 +1,44 @@
 {
   "expo": {
     "name": "Travel Rescue Servicer",
-    "slug": "rebound-servicer",
+    "slug": "travel-rescue-servicer",
     "scheme": "reboundservicer",
     "version": "0.1.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "backgroundColor": "#FFFFFF",
-    "web": { "bundler": "metro", "output": "single" },
-    "plugins": ["expo-router"],
-    "experiments": { "typedRoutes": true }
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "owner": "plinkdev",
+    "android": {
+      "package": "dev.plinkdev.travelrescue.servicer"
+    },
+    "ios": {
+      "bundleIdentifier": "dev.plinkdev.travelrescue.servicer"
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "e3ae24f6-e5e8-49a8-8c7f-7b76f62b2e91"
+      }
+    }
   }
 }
